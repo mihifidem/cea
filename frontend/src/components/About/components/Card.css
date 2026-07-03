@@ -1,0 +1,37 @@
+.cards{
+   display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.card{
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    background-color: rgb(250, 244, 212);
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+}
+
+/* Responsive: tablet and mobile */
+@media (max-width: 900px) {
+    .cards{
+        justify-content: space-around;
+    }
+    .card{
+        width: calc(50% - 20px);
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cards{
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+    .card{
+        width: 90%;
+        padding: 16px;
+    }
+}
